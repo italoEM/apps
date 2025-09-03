@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mensagem de Conforto</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="profile">
+            <i class="fas fa-heartbeat"></i>
+            <h2 id="her-name-menu">Seu Amor</h2>
+        </div>
+        <nav class="menu">
+            <ul>
+                <li><a href="index.html" class="menu-item"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="gallery.html" class="menu-item"><i class="fas fa-images"></i> Galeria</a></li>
+                <li><a href="surprise.html" class="menu-item"><i class="fas fa-gift"></i> Surpresas</a></li>
+                <li><a href="comfort.html" class="menu-item active"><i class="fas fa-hand-holding-heart"></i> Conforto</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <div class="content">
+        <section id="comfort" class="page active">
+            <div class="card">
+                <h2 class="card-title"><i class="fas fa-hand-holding-heart"></i> Precisa de um abraço?</h2>
+                <p>Se você estiver triste, mal, ou apenas precisando de uma palavra de conforto, clique aqui para receber uma mensagem minha.</p>
+                <button id="comfort-btn" class="main-btn">Abrir Mensagem de Conforto</button>
+            </div>
+        </section>
+    </div>
+
+    <div id="comfort-modal" class="modal">
+        <div class="modal-content">
+            <span id="close-comfort-modal" class="close-btn">&times;</span>
+            <h3 class="modal-title">Uma mensagem para você:</h3>
+            <p id="comfort-message" class="modal-text"></p>
+        </div>
+    </div>
+
+    <script src="js.js"></script>
+</body>
+</html>

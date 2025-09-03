@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caixa Mágica de Surpresas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="profile">
+            <i class="fas fa-heartbeat"></i>
+            <h2 id="her-name-menu">Seu Amor</h2>
+        </div>
+        <nav class="menu">
+            <ul>
+                <li><a href="index.html" class="menu-item"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="gallery.html" class="menu-item"><i class="fas fa-images"></i> Galeria</a></li>
+                <li><a href="surprise.html" class="menu-item active"><i class="fas fa-gift"></i> Surpresas</a></li>
+                <li><a href="comfort.html" class="menu-item"><i class="fas fa-hand-holding-heart"></i> Conforto</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <div class="content">
+        <section id="surprise" class="page active">
+            <div class="card">
+                <h2 class="card-title"><i class="fas fa-gift"></i> Caixa Mágica de Surpresas</h2>
+                <p>Abra e receba uma mensagem especial aleatória! Você nunca sabe o que vai encontrar.</p>
+                <button id="surprise-btn" class="main-btn">Abrir Surpresa!</button>
+            </div>
+        </section>
+    </div>
+
+    <div id="surprise-modal" class="modal">
+        <div class="modal-content">
+            <span id="close-modal-btn" class="close-btn">&times;</span>
+            <h3 id="surprise-title" class="modal-title"></h3>
+            <p id="surprise-text" class="modal-text"></p>
+        </div>
+    </div>
+
+    <script src="js.js"></script>
+</body>
+</html>
